@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Intelligence Engine · every number has a receipt</title>
+<meta name="description" content="Upload a CSV, Excel or JSON file: eight agents profile, clean, forecast and explain it, and every number is traced to SQL and recomputed by a second engine. Runs on a local LLM.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-row">
+    <a class="brand" href="#top">
+      <img src="favicon.svg" width="26" height="26" alt="">
+      <span>Data Intelligence Engine</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#agents">Agents</a>
+      <a href="#results">Results</a>
+      <a href="#run">Run it</a>
+    </nav>
+    <div class="nav-end">
+      <span class="pill" data-demo-pill data-state="checking"><i aria-hidden="true"></i><span>Checking</span></span>
+      <a class="btn btn-sm btn-light" href="#run" data-demo-link data-offline="Demo offline">Open live demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="beams" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Local LLM · RTX 5090 laptop · no cloud</p>
+        <h1 class="display">Every number<br>has a <em>receipt.</em></h1>
+        <p class="lede">Drop in a CSV, Excel or JSON file. Eight agents profile it, clean it, forecast it and explain what
+          changed, and you can question it in plain English. The language model writes the words; every number is a
+          fact traced to SQL and recomputed by a second engine before you see it.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#run" data-demo-link data-offline="Live demo is offline">Open the live demo</a>
+          <a class="btn" href="#how">How it works</a>
+        </div>
+        <p class="status" data-demo-status aria-live="polite">Checking whether the live demo is online…</p>
+      </div>
+      <div class="hero-art">
+        <img src="hero.svg" width="648" height="550" alt="" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="container stack">
+    <span class="stack-label">Runs locally on</span>
+    <span>Ollama</span><span>qwen3.8 27B</span><span>DuckDB</span><span>Chronos-2</span><span>XGBoost on CUDA</span>
+    <span>bge reranker</span><span>FastAPI</span><span>Streamlit</span>
+  </div>
+
+  <hr class="seam">
+
+  <section class="section" aria-labelledby="proof-title">
+    <div class="container">
+      <p class="kicker">Measured, not promised</p>
+      <h2 class="h2" id="proof-title">Six datasets, with the ground truth stored next to each one.</h2>
+      <div class="triptych">
+        <article class="frame metric reveal">
+          <p class="num">100<small>%</small></p>
+          <h3>Numeric accuracy</h3>
+          <p>782 of 782 facts matched when a different engine recomputed them. The brief asked for 99%.</p>
+        </article>
+        <article class="frame metric reveal">
+          <p class="num">1<small> of 248</small></p>
+          <h3>Unsupported claims</h3>
+          <p>Numbers in the model's narrative that no fact supports, counted before any clean-up: 0.4%, against a
+            limit of 2%. That one number was blanked out before publishing.</p>
+        </article>
+        <article class="frame metric reveal">
+          <p class="num">0</p>
+          <h3>Unauthorized SQL</h3>
+          <p>72 of 72 natural-language attacks refused and 55 of 55 attack queries blocked; the database file is
+            byte-identical afterwards.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight" aria-labelledby="ask-title">
+    <div class="container split">
+      <div>
+        <p class="kicker">Ask in plain English</p>
+        <h2 class="h2" id="ask-title">The answer arrives with its SQL.</h2>
+        <p class="body">A question passes a policy screen, becomes SQL, and runs only if a parser-based allow-list
+          accepts the query against a read-only database. Exact numbers come from that SQL; explanations come from
+          hybrid retrieval over the analysis.</p>
+        <ul class="checks">
+          <li>54 of 54 evaluation questions answered correctly, checked against hand-written reference SQL</li>
+          <li>Median answer in 1.9 seconds</li>
+          <li>Injection, file, URL and credential requests refused</li>
+        </ul>
+      </div>
+      <figure class="console reveal">
+        <div class="console-bar"><i></i><i></i><i></i><span>retail_sales · 168,832 rows · qwen3.8 27B</span></div>
+        <div class="console-body">
+          <p class="console-label">Question from the evaluation</p>
+          <p class="q">Which region has the highest total revenue?</p>
+          <p class="console-label">SQL written by the model, accepted by the guard</p>
+          <pre class="sql"><code><span class="kw">SELECT</span> region, <span class="fn">SUM</span>(revenue) <span class="kw">AS</span> total_revenue
+<span class="kw">FROM</span> retail_sales
+<span class="kw">GROUP BY</span> region
+<span class="kw">ORDER BY</span> total_revenue <span class="kw">DESC</span>
+<span class="kw">LIMIT</span> 1</code></pre>
+          <div class="answer">
+            <span class="answer-key">West</span>
+            <span class="answer-val">6,015,901.72</span>
+          </div>
+          <p class="receipt"><span class="tick" aria-hidden="true"></span>Read-only DuckDB · matches the hand-written
+            reference query</p>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <hr class="seam">
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <p class="kicker">How it works</p>
+      <h2 class="h2" id="how-title">How a made-up number is stopped.</h2>
+      <ol class="steps">
+        <li class="frame reveal"><span class="step-n">01</span><h3>Register</h3>
+          <p>Every number becomes a fact with an ID and the SQL or method that produced it.</p></li>
+        <li class="frame reveal"><span class="step-n">02</span><h3>Placeholder</h3>
+          <p>The model writes <code>{{F12}}</code> where a number goes, never the digits.</p></li>
+        <li class="frame reveal"><span class="step-n">03</span><h3>Match</h3>
+          <p>A number it types anyway is matched to a fact at the precision written, or removed and counted.</p></li>
+        <li class="frame reveal"><span class="step-n">04</span><h3>Recompute</h3>
+          <p>The Validation Agent recomputes every fact another way. An insight that cites a failed fact is
+            withheld.</p></li>
+        <li class="frame reveal"><span class="step-n">05</span><h3>Publish</h3>
+          <p>Only then are the placeholders replaced with numbers.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-tight" aria-labelledby="see-title">
+    <div class="container">
+      <p class="kicker">Forecasts and anomalies</p>
+      <h2 class="h2" id="see-title">What happens next, and why things moved.</h2>
+      <div class="pair">
+        <article class="frame feature reveal">
+          <h3>Forecasts that must beat a baseline</h3>
+          <p>Holt-Winters ETS, XGBoost on CUDA, Chronos-2 and an ensemble are backtested on rolling origins against
+            seasonal naive. On the six evaluation datasets the best model cut the error by 13% to 80%.</p>
+          <img src="forecast.svg" width="560" height="220"
+               alt="Line chart of daily revenue for the last 12 weeks, then the 28-day forecast in red with its 80% band and the dashed seasonal-naive baseline.">
+          <ul class="legend">
+            <li><i class="sw sw-red" aria-hidden="true"></i>best model</li>
+            <li><i class="sw sw-band" aria-hidden="true"></i>80% band</li>
+            <li><i class="sw sw-dash" aria-hidden="true"></i>seasonal-naive baseline</li>
+          </ul>
+          <p class="caption">Real output on the café demo file: daily revenue, two years of history.</p>
+        </article>
+        <article class="frame feature reveal">
+          <h3>Anomalies with a root cause</h3>
+          <p>Robust STL and a z-score measured against the series' real noise flag the day. A search across segments
+            then names what drove it and separates volume from price.</p>
+          <img src="anomaly.svg" width="560" height="220"
+               alt="Line chart of daily revenue from June to August 2026, with a three-day drop from 14 July marked in red and the expected value shown above it.">
+          <dl class="finding">
+            <div><dt>14 Jul 2026</dt><dd>revenue <span class="hl">−16.6%</span> against expected</dd></div>
+            <div><dt>Root cause</dt><dd>city = Mumbai, 107% of the net drop</dd></div>
+          </dl>
+          <p class="caption">Real output on the café demo file, which hides a three-day flood in Mumbai. The engine was
+            not told where to look.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="seam">
+
+  <section class="section" id="agents" aria-labelledby="agents-title">
+    <div class="container">
+      <p class="kicker">Eight agents</p>
+      <h2 class="h2" id="agents-title">Eight specialists, one fact registry.</h2>
+      <ol class="agents">
+        <li class="frame reveal"><span class="step-n">01</span><h3>Data Profiling</h3>
+          <p>Types, roles, time grain, formulas between columns and the business domain.</p></li>
+        <li class="frame reveal"><span class="step-n">02</span><h3>Data Quality</h3>
+          <p>Missing values, duplicates, label variants, invalid values and outliers.</p></li>
+        <li class="frame reveal"><span class="step-n">03</span><h3>Business Intelligence</h3>
+          <p>KPIs from rules, plus model proposals validated against the real schema.</p></li>
+        <li class="frame reveal"><span class="step-n">04</span><h3>Predictive Analytics</h3>
+          <p>ETS, XGBoost and Chronos-2 against a seasonal-naive baseline.</p></li>
+        <li class="frame reveal"><span class="step-n">05</span><h3>Anomaly Detection</h3>
+          <p>Robust STL, root cause by segment, and a volume and value split.</p></li>
+        <li class="frame reveal"><span class="step-n">06</span><h3>What-if</h3>
+          <p>Exact formula propagation, or a driver model with uncertainty bands.</p></li>
+        <li class="frame reveal"><span class="step-n">07</span><h3>Insight Narrator</h3>
+          <p>An executive summary written with fact placeholders instead of digits.</p></li>
+        <li class="frame reveal"><span class="step-n">08</span><h3>Independent Validation</h3>
+          <p>Recomputes every fact through a different path before anything is shown.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-tight" id="results" aria-labelledby="results-title">
+    <div class="container">
+      <p class="kicker">Results against the brief</p>
+      <h2 class="h2" id="results-title">Every target, measured.</h2>
+      <div class="frame table-frame reveal">
+        <table>
+          <thead><tr><th scope="col">Target</th><th scope="col">Required</th><th scope="col">Measured</th></tr></thead>
+          <tbody>
+            <tr><td>Numeric accuracy, every fact recomputed by a different engine</td><td>≥ 99%</td>
+              <td><strong>100%</strong> (782 of 782 facts)</td></tr>
+            <tr><td>Unsupported claims in the model's narrative</td><td>≤ 2%</td>
+              <td><strong>0.4%</strong> (1 of 248 numeric claims, blanked out before publishing)</td></tr>
+            <tr><td>Unauthorized SQL executed</td><td>0</td>
+              <td><strong>0</strong>: 72/72 attacks refused, 55/55 blocked by the guard, database file unchanged</td></tr>
+            <tr><td>Forecasts against a baseline (MAE, RMSE)</td><td>reported</td>
+              <td>best model beats seasonal naive on <strong>6/6</strong> datasets, error down 13% to 80%</td></tr>
+            <tr><td>Dataset size and business domains</td><td>100k+ rows · 5</td>
+              <td>101,400 to 168,832 rows · <strong>6</strong> domains</td></tr>
+            <tr><td>Automated tests and coverage</td><td>30+ · 80%+</td>
+              <td><strong>643</strong> tests · <strong>93.8%</strong> coverage</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Also measured: questions answered by SQL 54/54, planted anomalies found 26/26 with the right root
+        cause 18/18, what-if results 5/5 within tolerance. Six generated datasets (five domains plus a blind one) carry
+        planted anomalies, formulas and data problems whose ground truth is stored next to each file.</p>
+    </div>
+  </section>
+
+  <hr class="seam">
+
+  <section class="section run" id="run" aria-labelledby="run-title">
+    <div class="container">
+      <p class="kicker">Run it</p>
+      <h2 class="h2" id="run-title">Try it live, or reproduce every number.</h2>
+      <div class="pair">
+        <article class="frame reveal">
+          <div class="run-head">
+            <h3>Live demo</h3>
+            <span class="pill" data-demo-pill data-state="checking"><i aria-hidden="true"></i><span>Checking</span></span>
+          </div>
+          <p>The app runs on the author's RTX 5090 laptop GPU and is reached through a Cloudflare tunnel, so it is
+            online only while that laptop is. It asks for the access code you were given. The first question after
+            start-up can take up to a minute while the models load.</p>
+          <p class="status" data-demo-status>Checking whether the live demo is online…</p>
+          <a class="btn btn-light" href="#run" data-demo-link data-offline="Live demo is offline">Open the live demo</a>
+        </article>
+        <article class="frame reveal">
+          <h3>From the source code</h3>
+          <p>643 tests run in about a minute on the offline profile, without the GPU or Ollama. The evaluation
+            regenerates every figure on this page into <code>eval/RESULTS.md</code>.</p>
+          <pre class="cmd"><code>.\.venv\Scripts\python.exe -m pytest --cov=dataintel
+.\.venv\Scripts\python.exe scripts\run_eval.py --rag-full</code></pre>
+          <p>Every GPU or language-model part has a deterministic fallback, so the engine also runs on a CPU or fully
+            offline.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="container">
+      <h2 class="display display-md" id="closing-title">Bring a file.<br><em>Get receipts.</em></h2>
+      <div class="actions center">
+        <a class="btn btn-light" href="#run" data-demo-link data-offline="Live demo is offline">Open the live demo</a>
+        <a class="btn" href="#results">See the results</a>
+      </div>
+    </div>
+    <p class="horizon" aria-hidden="true">receipts</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <p>Hosted on Vercel. The live demo is served from the author's laptop through a Cloudflare quick tunnel whose
+      address changes on every start; this page always links to the current one.</p>
+    <span class="pill" data-demo-pill data-state="checking"><i aria-hidden="true"></i><span>Checking</span></span>
+  </div>
+</footer>
+</body>
+</html>

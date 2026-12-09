@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 550" width="648" height="550">
+<defs>
+  <linearGradient id="faceT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26282c"/><stop offset="1" stop-color="#0e0f11"/></linearGradient>
+  <linearGradient id="faceL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101113"/><stop offset="1" stop-color="#020202"/></linearGradient>
+  <linearGradient id="faceR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16171a"/><stop offset="1" stop-color="#030303"/></linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset=".45" stop-color="#ff3b30" stop-opacity="0"/><stop offset="1" stop-color="#ff3b30" stop-opacity=".34"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2a1f" stop-opacity="0"/><stop offset=".42" stop-color="#ff3b2e" stop-opacity=".9"/><stop offset=".75" stop-color="#d0001f" stop-opacity=".35"/><stop offset="1" stop-color="#8a0012" stop-opacity="0"/></linearGradient>
+  <radialGradient id="halo" cx=".6" cy=".3" r=".55"><stop offset="0" stop-color="#ff3a2c" stop-opacity=".42"/><stop offset=".45" stop-color="#ff2a1f" stop-opacity=".12"/><stop offset="1" stop-color="#ff2a1f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b30" stop-opacity=".2"/><stop offset=".6" stop-color="#ff3b30" stop-opacity=".05"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vignette" cx=".5" cy=".46" r=".62"><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <filter id="soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <filter id="shadow" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0"/></filter>
+  <radialGradient id="fadeg" cx=".5" cy=".45" r=".5"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="648" height="550"><rect width="648" height="550" fill="url(#fadeg)"/></mask>
+  <clipPath id="faces"><polygon points="324.0,33.0 384.0,63.0 324.0,93.0 264.0,63.0"/><polygon points="264.0,63.0 324.0,93.0 324.0,365.0 264.0,335.0"/><polygon points="324.0,93.0 384.0,63.0 384.0,335.0 324.0,365.0"/><polygon points="255.0,141.5 315.0,171.5 255.0,201.5 195.0,171.5"/><polygon points="195.0,171.5 255.0,201.5 255.0,399.5 195.0,369.5"/><polygon points="255.0,201.5 315.0,171.5 315.0,369.5 255.0,399.5"/><polygon points="393.0,123.5 453.0,153.5 393.0,183.5 333.0,153.5"/><polygon points="333.0,153.5 393.0,183.5 393.0,399.5 333.0,369.5"/><polygon points="393.0,183.5 453.0,153.5 453.0,369.5 393.0,399.5"/><polygon points="186.0,246.0 246.0,276.0 186.0,306.0 126.0,276.0"/><polygon points="126.0,276.0 186.0,306.0 186.0,434.0 126.0,404.0"/><polygon points="186.0,306.0 246.0,276.0 246.0,404.0 186.0,434.0"/><polygon points="324.0,190.0 384.0,220.0 324.0,250.0 264.0,220.0"/><polygon points="264.0,220.0 324.0,250.0 324.0,434.0 264.0,404.0"/><polygon points="324.0,250.0 384.0,220.0 384.0,404.0 324.0,434.0"/><polygon points="462.0,216.0 522.0,246.0 462.0,276.0 402.0,246.0"/><polygon points="402.0,246.0 462.0,276.0 462.0,434.0 402.0,404.0"/><polygon points="462.0,276.0 522.0,246.0 522.0,404.0 462.0,434.0"/><polygon points="255.0,262.5 315.0,292.5 255.0,322.5 195.0,292.5"/><polygon points="195.0,292.5 255.0,322.5 255.0,468.5 195.0,438.5"/><polygon points="255.0,322.5 315.0,292.5 315.0,438.5 255.0,468.5"/><polygon points="393.0,292.5 453.0,322.5 393.0,352.5 333.0,322.5"/><polygon points="333.0,322.5 393.0,352.5 393.0,468.5 333.0,438.5"/><polygon points="393.0,352.5 453.0,322.5 453.0,438.5 393.0,468.5"/><polygon points="324.0,353.0 384.0,383.0 324.0,413.0 264.0,383.0"/><polygon points="264.0,383.0 324.0,413.0 324.0,503.0 264.0,473.0"/><polygon points="324.0,413.0 384.0,383.0 384.0,473.0 324.0,503.0"/></clipPath>
+</defs>
+<g mask="url(#fade)">
+<rect width="648" height="550" fill="url(#halo)"/>
+<g transform="rotate(-36 470 170)" filter="url(#soft)"><rect x="120" y="-40" width="720" height="46" rx="23.0" fill="url(#beam)" opacity="0.55"/><rect x="120" y="34" width="720" height="18" rx="9.0" fill="url(#beam)" opacity="0.85"/><rect x="120" y="78" width="720" height="30" rx="15.0" fill="url(#beam)" opacity="0.45"/><rect x="120" y="142" width="720" height="12" rx="6.0" fill="url(#beam)" opacity="0.9"/><rect x="120" y="176" width="720" height="38" rx="19.0" fill="url(#beam)" opacity="0.35"/><rect x="120" y="246" width="720" height="16" rx="8.0" fill="url(#beam)" opacity="0.6"/></g>
+</g>
+<ellipse cx="324.0" cy="488.0" rx="270" ry="64" fill="url(#floor)" filter="url(#shadow)"/>
+<ellipse cx="324.0" cy="470.0" rx="190" ry="34" fill="#000" opacity=".85" filter="url(#shadow)"/>
+<g>
+  <polygon points="264.0,63.0 324.0,93.0 324.0,365.0 264.0,335.0" fill="url(#faceL)"/>
+  <polygon points="324.0,93.0 384.0,63.0 384.0,335.0 324.0,365.0" fill="url(#faceR)"/>
+  <polygon points="324.0,93.0 384.0,63.0 384.0,335.0 324.0,365.0" fill="url(#rim)"/>
+  <polygon points="324.0,33.0 384.0,63.0 324.0,93.0 264.0,63.0" fill="url(#faceT)"/>
+  <polyline points="264.0,63.0 324.0,33.0 384.0,63.0" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="264.0,63.0 324.0,93.0 384.0,63.0" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="324.0" y1="93.0" x2="324.0" y2="365.0" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="384.0" y1="63.0" x2="384.0" y2="335.0"/><line x1="324.0" y1="33.0" x2="384.0" y2="63.0"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="384.0" y1="63.0" x2="384.0" y2="335.0"/><line x1="324.0" y1="33.0" x2="384.0" y2="63.0"/></g>
+</g><g>
+  <polygon points="195.0,171.5 255.0,201.5 255.0,399.5 195.0,369.5" fill="url(#faceL)"/>
+  <polygon points="255.0,201.5 315.0,171.5 315.0,369.5 255.0,399.5" fill="url(#faceR)"/>
+  <polygon points="255.0,201.5 315.0,171.5 315.0,369.5 255.0,399.5" fill="url(#rim)"/>
+  <polygon points="255.0,141.5 315.0,171.5 255.0,201.5 195.0,171.5" fill="url(#faceT)"/>
+  <polyline points="195.0,171.5 255.0,141.5 315.0,171.5" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="195.0,171.5 255.0,201.5 315.0,171.5" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="255.0" y1="201.5" x2="255.0" y2="399.5" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="315.0" y1="171.5" x2="315.0" y2="369.5"/><line x1="255.0" y1="141.5" x2="315.0" y2="171.5"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="315.0" y1="171.5" x2="315.0" y2="369.5"/><line x1="255.0" y1="141.5" x2="315.0" y2="171.5"/></g>
+</g><g>
+  <polygon points="333.0,153.5 393.0,183.5 393.0,399.5 333.0,369.5" fill="url(#faceL)"/>
+  <polygon points="393.0,183.5 453.0,153.5 453.0,369.5 393.0,399.5" fill="url(#faceR)"/>
+  <polygon points="393.0,183.5 453.0,153.5 453.0,369.5 393.0,399.5" fill="url(#rim)"/>
+  <polygon points="393.0,123.5 453.0,153.5 393.0,183.5 333.0,153.5" fill="url(#faceT)"/>
+  <polyline points="333.0,153.5 393.0,123.5 453.0,153.5" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="333.0,153.5 393.0,183.5 453.0,153.5" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="393.0" y1="183.5" x2="393.0" y2="399.5" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="453.0" y1="153.5" x2="453.0" y2="369.5"/><line x1="393.0" y1="123.5" x2="453.0" y2="153.5"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="453.0" y1="153.5" x2="453.0" y2="369.5"/><line x1="393.0" y1="123.5" x2="453.0" y2="153.5"/></g>
+</g><g>
+  <polygon points="126.0,276.0 186.0,306.0 186.0,434.0 126.0,404.0" fill="url(#faceL)"/>
+  <polygon points="186.0,306.0 246.0,276.0 246.0,404.0 186.0,434.0" fill="url(#faceR)"/>
+  <polygon points="186.0,306.0 246.0,276.0 246.0,404.0 186.0,434.0" fill="url(#rim)"/>
+  <polygon points="186.0,246.0 246.0,276.0 186.0,306.0 126.0,276.0" fill="url(#faceT)"/>
+  <polyline points="126.0,276.0 186.0,246.0 246.0,276.0" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="126.0,276.0 186.0,306.0 246.0,276.0" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="186.0" y1="306.0" x2="186.0" y2="434.0" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="246.0" y1="276.0" x2="246.0" y2="404.0"/><line x1="186.0" y1="246.0" x2="246.0" y2="276.0"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="246.0" y1="276.0" x2="246.0" y2="404.0"/><line x1="186.0" y1="246.0" x2="246.0" y2="276.0"/></g>
+</g><g>
+  <polygon points="264.0,220.0 324.0,250.0 324.0,434.0 264.0,404.0" fill="url(#faceL)"/>
+  <polygon points="324.0,250.0 384.0,220.0 384.0,404.0 324.0,434.0" fill="url(#faceR)"/>
+  <polygon points="324.0,250.0 384.0,220.0 384.0,404.0 324.0,434.0" fill="url(#rim)"/>
+  <polygon points="324.0,190.0 384.0,220.0 324.0,250.0 264.0,220.0" fill="url(#faceT)"/>
+  <polyline points="264.0,220.0 324.0,190.0 384.0,220.0" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="264.0,220.0 324.0,250.0 384.0,220.0" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="324.0" y1="250.0" x2="324.0" y2="434.0" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="384.0" y1="220.0" x2="384.0" y2="404.0"/><line x1="324.0" y1="190.0" x2="384.0" y2="220.0"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="384.0" y1="220.0" x2="384.0" y2="404.0"/><line x1="324.0" y1="190.0" x2="384.0" y2="220.0"/></g>
+</g><g>
+  <polygon points="402.0,246.0 462.0,276.0 462.0,434.0 402.0,404.0" fill="url(#faceL)"/>
+  <polygon points="462.0,276.0 522.0,246.0 522.0,404.0 462.0,434.0" fill="url(#faceR)"/>
+  <polygon points="462.0,276.0 522.0,246.0 522.0,404.0 462.0,434.0" fill="url(#rim)"/>
+  <polygon points="462.0,216.0 522.0,246.0 462.0,276.0 402.0,246.0" fill="url(#faceT)"/>
+  <polyline points="402.0,246.0 462.0,216.0 522.0,246.0" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="402.0,246.0 462.0,276.0 522.0,246.0" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="462.0" y1="276.0" x2="462.0" y2="434.0" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="522.0" y1="246.0" x2="522.0" y2="404.0"/><line x1="462.0" y1="216.0" x2="522.0" y2="246.0"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="522.0" y1="246.0" x2="522.0" y2="404.0"/><line x1="462.0" y1="216.0" x2="522.0" y2="246.0"/></g>
+</g><g>
+  <polygon points="195.0,292.5 255.0,322.5 255.0,468.5 195.0,438.5" fill="url(#faceL)"/>
+  <polygon points="255.0,322.5 315.0,292.5 315.0,438.5 255.0,468.5" fill="url(#faceR)"/>
+  <polygon points="255.0,322.5 315.0,292.5 315.0,438.5 255.0,468.5" fill="url(#rim)"/>
+  <polygon points="255.0,262.5 315.0,292.5 255.0,322.5 195.0,292.5" fill="url(#faceT)"/>
+  <polyline points="195.0,292.5 255.0,262.5 315.0,292.5" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="195.0,292.5 255.0,322.5 315.0,292.5" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="255.0" y1="322.5" x2="255.0" y2="468.5" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="315.0" y1="292.5" x2="315.0" y2="438.5"/><line x1="255.0" y1="262.5" x2="315.0" y2="292.5"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="315.0" y1="292.5" x2="315.0" y2="438.5"/><line x1="255.0" y1="262.5" x2="315.0" y2="292.5"/></g>
+</g><g>
+  <polygon points="333.0,322.5 393.0,352.5 393.0,468.5 333.0,438.5" fill="url(#faceL)"/>
+  <polygon points="393.0,352.5 453.0,322.5 453.0,438.5 393.0,468.5" fill="url(#faceR)"/>
+  <polygon points="393.0,352.5 453.0,322.5 453.0,438.5 393.0,468.5" fill="url(#rim)"/>
+  <polygon points="393.0,292.5 453.0,322.5 393.0,352.5 333.0,322.5" fill="url(#faceT)"/>
+  <polyline points="333.0,322.5 393.0,292.5 453.0,322.5" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="333.0,322.5 393.0,352.5 453.0,322.5" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="393.0" y1="352.5" x2="393.0" y2="468.5" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="453.0" y1="322.5" x2="453.0" y2="438.5"/><line x1="393.0" y1="292.5" x2="453.0" y2="322.5"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="453.0" y1="322.5" x2="453.0" y2="438.5"/><line x1="393.0" y1="292.5" x2="453.0" y2="322.5"/></g>
+</g><g>
+  <polygon points="264.0,383.0 324.0,413.0 324.0,503.0 264.0,473.0" fill="url(#faceL)"/>
+  <polygon points="324.0,413.0 384.0,383.0 384.0,473.0 324.0,503.0" fill="url(#faceR)"/>
+  <polygon points="324.0,413.0 384.0,383.0 384.0,473.0 324.0,503.0" fill="url(#rim)"/>
+  <polygon points="324.0,353.0 384.0,383.0 324.0,413.0 264.0,383.0" fill="url(#faceT)"/>
+  <polyline points="264.0,383.0 324.0,353.0 384.0,383.0" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1"/>
+  <polyline points="264.0,383.0 324.0,413.0 384.0,383.0" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1"/>
+  <line x1="324.0" y1="413.0" x2="324.0" y2="503.0" stroke="#fff" stroke-opacity=".07"/>
+  <g stroke="#ff4433" stroke-width="3" opacity=".75" filter="url(#glow)"><line x1="384.0" y1="383.0" x2="384.0" y2="473.0"/><line x1="324.0" y1="353.0" x2="384.0" y2="383.0"/></g>
+  <g stroke="#ff7a66" stroke-width="1.1" opacity=".9"><line x1="384.0" y1="383.0" x2="384.0" y2="473.0"/><line x1="324.0" y1="353.0" x2="384.0" y2="383.0"/></g>
+</g>
+<rect width="648" height="550" filter="url(#grain)" clip-path="url(#faces)" opacity=".07"/>
+</svg>

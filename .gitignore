@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+data/store/
+data/uploads/
+*.duckdb
+*.duckdb.wal
+.hypothesis/
+
+# public live demo (scripts/public_demo.py): access code, logs, deployed copy, Vercel link
+.public/
+.vercel/
+site/.vercel/
+*.log
+.streamlit/secrets.toml
+
+# local data: scripts/generate_datasets.py recreates the datasets; the store and visitor uploads stay private
+data/
+# local backups of replaced files and reports
+backups/
+.ruff_cache/

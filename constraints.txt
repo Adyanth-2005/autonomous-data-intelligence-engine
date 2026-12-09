@@ -1,0 +1,4 @@
+# Keep the CUDA (Blackwell sm_120) build of torch that is already installed.
+# On a fresh machine install it first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128

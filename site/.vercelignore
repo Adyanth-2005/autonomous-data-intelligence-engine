@@ -1,0 +1,4 @@
+# Never upload local secrets or the Vercel link (vercel link writes VERCEL_OIDC_TOKEN into .env.local)
+.env*
+.vercel
+.gitignore

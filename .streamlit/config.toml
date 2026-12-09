@@ -1,0 +1,47 @@
+# Theme for the Streamlit UI: a near-black blue canvas, icy text, glass surfaces and capsule actions, with Inter for
+# text and Manrope for headings. These are the colours Streamlit's own widgets use; the page itself is shaped by
+# ui/theme.css. Streamlit reads this file at start-up when it is started from the project root, as
+# scripts/public_demo.py and the README commands do. The previous red theme is kept in
+# backups/2026-12-05_ui-before-luminous/.streamlit/config.toml.
+[theme]
+base = "dark"
+primaryColor = "#98c0ef"
+backgroundColor = "#05060f"
+secondaryBackgroundColor = "#10121d"
+textColor = "#c7d3ea"
+linkColor = "#a9c8f2"
+linkUnderline = false
+borderColor = "#1b1e2a"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "12px"
+buttonRadius = "full"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap, sans-serif"
+headingFontWeights = 500
+metricValueFontSize = "1.9rem"
+codeBackgroundColor = "#0a0c17"
+dataframeHeaderBackgroundColor = "#0a0c17"
+dataframeHeaderTextColor = "#9da7ba"
+dataframeBorderColor = "#1b1e2a"
+redColor = "#ff8fa0"
+orangeColor = "#f2b27b"
+yellowColor = "#f0d27a"
+blueColor = "#98c0ef"
+greenColor = "#7fd8b4"
+violetColor = "#b4a7ff"
+grayColor = "#81899b"
+chartCategoricalColors = ["#98c0ef", "#b4a7ff", "#7fd4e6", "#f2b27b", "#7fd8b4", "#c7d3ea", "#ff9fb2", "#6c7fd8"]
+chartSequentialColors = ["#0b1226", "#101c3d", "#16295a", "#1f3a7a", "#2b4f98", "#3f68b3", "#5884c8", "#77a2db",
+                         "#a2c3ea", "#d8ecf8"]
+
+[theme.sidebar]
+backgroundColor = "#070811"
+secondaryBackgroundColor = "#10121d"
+borderColor = "#1b1e2a"
+
+[runner]
+# A click made while a question is being answered waits until the answer is saved. With fast reruns (Streamlit's
+# default) the click started a second run at once, which drew the page before the first run had saved the answer:
+# the answer never appeared, although the GPU had written it.
+fastReruns = false
